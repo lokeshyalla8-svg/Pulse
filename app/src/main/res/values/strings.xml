@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">ESP Monitor</string>
+    <string name="app_subtitle">Offline BLE Measurement Console</string>
+    <string name="offline_badge_label">Offline Mode • Local BLE Only</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Splash & PIN Lock -->
+    <string name="splash_initializing">Initializing local BLE console…</string>
+    <string name="pin_welcome_title">Welcome to ESP Monitor</string>
+    <string name="pin_welcome_subtitle">Enter the 4-digit access PIN to unlock the offline measurement workspace.</string>
+    <string name="pin_demo_note">Local access lock • No internet or account required</string>
+    <string name="pin_unlock_button">Unlock</string>
+    <string name="pin_backspace_cd">Backspace</string>
+    <string name="pin_clear_button">Clear</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_connect_prompt_title">No ESP32-MONITOR connected</string>
+    <string name="dashboard_connect_prompt_body">Connect to an ESP32-MONITOR device over Bluetooth Low Energy to view live device status and start measurements.</string>
+    <string name="dashboard_open_scanner">Connect Device</string>
+    <string name="dashboard_disconnect">Disconnect</string>
+    <string name="dashboard_reconnect">Reconnect</string>
+    <string name="dashboard_start_measurement">Start Measurement</string>
+    <string name="dashboard_refresh_status">Refresh Status</string>
+    <string name="dashboard_measurement_in_progress">Measurement in progress</string>
+    <string name="dashboard_demo_banner">DEMO — NOT A REAL MEASUREMENT</string>
+    <string name="dashboard_status_completed">Measurement confirmed by device</string>
+    <string name="dashboard_status_idle">Device ready for measurement</string>
+    <string name="dashboard_status_disconnected_during_run">Bluetooth connection lost while measurement was active on device. Reconnect to retrieve status.</string>
+    <string name="dashboard_awaiting_confirmation">Sending command to ESP32…</string>
+    <string name="dashboard_last_received_prefix">Last received:</string>
+    <string name="dashboard_no_reading_yet">—</string>
+    <string name="dashboard_retry_measurement">Retry Measurement</string>
+
+    <!-- Errors -->
+    <string name="error_no_sensor">Sensor not detected by ESP32 hardware (NO_SENSOR). Check sensor wiring and retry.</string>
+    <string name="error_read_failed">ESP32 failed to acquire a sensor reading (READ_FAILED). Please retry measurement.</string>
+    <string name="error_unknown_device">Device reported measurement error (%1$s). Please retry.</string>
+    <string name="error_invalid_payload">Received unrecognized message from ESP32: %1$s</string>
+
+    <!-- Devices / BLE Connection -->
+    <string name="devices_title">Bluetooth Devices</string>
+    <string name="devices_scan_start">Scan Devices</string>
+    <string name="devices_scan_stop">Stop Scan</string>
+    <string name="devices_enable_bluetooth">Enable Bluetooth</string>
+    <string name="devices_grant_permissions">Grant Permissions</string>
+    <string name="devices_open_settings">App Settings</string>
+    <string name="devices_bluetooth_disabled_title">Bluetooth is turned off</string>
+    <string name="devices_bluetooth_disabled_body">Enable Bluetooth using the system prompt to scan and connect to ESP32-MONITOR.</string>
+    <string name="devices_permission_denied_title">Bluetooth permissions required</string>
+    <string name="devices_permission_denied_body">ESP Monitor needs Bluetooth permissions to discover and communicate with nearby ESP32-MONITOR hardware.</string>
+    <string name="devices_ble_unsupported">Bluetooth Low Energy is not supported on this device.</string>
+    <string name="devices_empty_scan">No BLE devices discovered yet. Power on ESP32-MONITOR and tap Scan Devices.</string>
+    <string name="devices_target_badge">Target Device</string>
+
+    <!-- History -->
+    <string name="history_title">Measurement History</string>
+    <string name="history_clear_action">Clear History</string>
+    <string name="history_clear_dialog_title">Clear measurement history?</string>
+    <string name="history_clear_dialog_body">This permanently removes all locally stored measurements from this device. This action cannot be undone.</string>
+    <string name="history_clear_confirm">Clear All</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_empty_title">No recorded measurements</string>
+    <string name="history_empty_body">Confirmed results observed from ESP32-MONITOR while connected will appear here automatically.</string>
+    <string name="history_volatile_disclaimer">ESP32 stores only the latest result in volatile memory without measurement IDs. Missed measurements while disconnected cannot be recovered.</string>
+    <string name="history_label_real">REAL</string>
+    <string name="history_label_demo">DEMO — NOT A REAL MEASUREMENT</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_device_section">Connected Device</string>
+    <string name="settings_actions_section">Session &amp; Storage</string>
+    <string name="settings_permissions_section">Bluetooth Permissions</string>
+    <string name="settings_about_section">About Application</string>
+    <string name="settings_lock_app">Lock Application</string>
+    <string name="settings_about_description">ESP Monitor communicates directly with ESP32-MONITOR hardware over Bluetooth Low Energy using a 20-byte UTF-8 GATT protocol. All operations and local history storage run 100% offline.</string>
+</resources>

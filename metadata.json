@@ -1,0 +1,6 @@
+{
+  "name": "ESP Monitor",
+  "description": "Offline native Android Bluetooth Low Energy measurement monitor for ESP32-MONITOR hardware devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
