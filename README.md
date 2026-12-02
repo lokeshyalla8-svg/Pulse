@@ -49,7 +49,7 @@ The pre-built Android APK is stored directly in this repository at [`releases/es
 **[Download ESP Monitor APK](releases/esp-monitor-debug.apk?raw=true)**
 
 - **Direct shareable URL (after pushing to GitHub):**  
-  `https://github.com/<OWNER>/<REPO>/raw/main/releases/esp-monitor-debug.apk`
+  `https://github.com/lokeshyalla8-svg/Pulse/raw/main/releases/esp-monitor-debug.apk`
 - **Access PIN:** `1234`
 - **Installation note:** Clicking the link on an Android device downloads `esp-monitor-debug.apk` in the browser; open the downloaded file to launch Android's Package Installer (allow **Install unknown apps** for your browser/files app if prompted).
 
